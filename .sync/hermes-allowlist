@@ -1,0 +1,11 @@
+# Hermes-skills (stier relativt til ~/.hermes/skills), der synkroniseres automatisk.
+# Tilføj en linje for at tage en Hermes-skill med. Alt andet i Hermes bliver lokalt.
+gsap-core
+gsap-frameworks
+gsap-performance
+gsap-plugins
+gsap-react
+gsap-scrolltrigger
+gsap-timeline
+gsap-utils
+impeccable
