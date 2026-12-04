@@ -56,10 +56,10 @@ if [[ -n "$hits" ]]; then
 fi
 
 added=$(git diff --cached --name-only --diff-filter=A | grep '/SKILL.md$' | cut -d/ -f1 | tr '\n' ' ')
-changed=$(git diff --cached --name-only | grep -v '^README.md$' | cut -d/ -f1 | sort -u | tr '\n' ' ')
+changed=$(git diff --cached --name-only | grep -v '^README.md$' | cut -d/ -f1 | sort -u | grep -vxF -f <(print -l ${=added}) | tr '\n' ' ')
 msg="Sync skills"
 [[ -n "$added" ]] && msg="$msg, added: ${added% }"
-[[ -n "$changed" ]] && msg="$msg, touched: ${changed% }"
+[[ -n "$changed" ]] && msg="$msg, updated: ${changed% }"
 
 git commit -q -m "$msg"
 if git push -q; then
