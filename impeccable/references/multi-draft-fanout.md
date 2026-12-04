@@ -1,0 +1,21 @@
+# Several very different drafts at once (fan-out)
+
+Use when the user asks for N (typically 3 to 5) clearly different visual drafts of one surface, to choose from before building. The decision-page round in new-work shows one assigned direction plus challengers. That is the wrong shape when the user wants N finished, clickable drafts. Say once that you are skipping the decision page, then do this:
+
+1. **Product truth first.** `concept-seed` refuses to roll without PRODUCT.md. Write it from what the user already said in the conversation, with assumptions labelled. Do not run a second interview when the chat already answered the init questions.
+2. **Roll for variety.** Run `concept-seed --scope direction --mode <mode>`. Use your own grounded list from the user's cultural world plus the dealt challengers as the pool, and pick N directions that differ in world, palette, light or dark, and shell. Vary the shell too (side rail, top bar, command-first, notes-first, keyboard-first) so the drafts are not one layout in five skins. On Operate surfaces, keep the MODE RULES: the world lends only type, palette, density and one signature move.
+3. **Shared brief file.** Write one `FAELLES-BRIEF.md` (or similar) in the project with the jobs the screen must do, the real data (pull it live, e.g. `hermes cron list`, rather than inventing it), the fixed "now" timestamp, the demo-data label, the technical rules (one self-contained HTML file, inline SVG icons, no emoji, banned fonts) and the bans from craft-floor. Every subagent reads this file, so the data stays identical across drafts.
+4. **Fan out.** Spawn one subagent per draft with `delegate_task` (they run in parallel, about 5 to 10 minutes). Each context holds the brief path, the craft-floor path, the direction (world, shell region by region, signature move, palette, suggested non-banned fonts), the required interactions, and the verify step: `browser_exec(local=True)`, open via `file://`, `Emulation.setDeviceMetricsOverride` 1440x900 and 1280, screenshot, at most two fix rounds, save a PNG next to the HTML.
+5. **Review yourself before presenting.** Re-screenshot every draft in one browser call and look at each one. Subagent self-reports are not proof. Show each PNG via `MEDIA:` with one line on what it is good at and its honest trade-off, link the HTML files, then give a short recommendation.
+
+## Merging the chosen draft with features from others
+When the user picks one draft and wants parts of another (e.g. a view switch): copy it to a new file, keep its world, and rebuild the borrowed feature in the chosen draft's vocabulary, not as a pasted-in second style. Put the switch in the header as a segmented control, add keyboard shortcuts that are ignored while typing in inputs, remember the last view in localStorage, and support a `?v=` URL parameter so every view can be screenshotted directly.
+
+## Pitfalls in hand-built single-file drafts
+- **Check syntax after every scripted edit:** `js('(()=>{try{new Function(document.scripts[0].text);return "ok"}catch(e){return e.message}})()')`. One syntax error kills every listener silently, and stale screenshots still look fine. A JS template literal edited into a single-quoted string is the usual culprit.
+- **Tabular numerals widen punctuation** in many grotesks (Schibsted Grotesk among them), so `21:52` reads as `21 : 52` and `22. nov` as `22 . nov`. Apply `tabular-nums` only to time cells, and wrap `:` `.` `,` in a span with `font-variant-numeric:normal`.
+- **Do not split text inside flex containers with a gap:** the gap is applied between the split spans too. Wrap the text in a single inner span first.
+- **Internal scroll in a grid or flex column** needs `min-height:0` on the column and `max-height:100%` on the scroller. Otherwise the page grows past the viewport, even with `body{overflow:hidden}`.
+- **Narrow week-grid columns (about 100px):** give each chip two lines (time above, name below with wrapping), not one truncated line. Ellipsized job names hide the very thing the grid is for.
+- **Long headings next to header controls:** put `flex:1;min-width:0` on the heading block and `white-space:nowrap` on the h1, or the title breaks onto two lines when the controls are wide.
+- **Synthetic hover in tests:** dispatch `mouseenter` from JS. `Input.dispatchMouseEvent` can time out the browser daemon.
