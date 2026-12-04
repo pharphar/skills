@@ -1,0 +1,302 @@
+{
+  "bots": [
+    {
+      "navn": "GPTBot",
+      "ejer": "OpenAI",
+      "slags": "træning",
+      "forklaring": "Blokerer I GPTBot, beder I OpenAI om ikke at træne deres AI-modeller på jeres indhold, og det ændrer ikke, om ChatGPT kan vise jer i sine søgesvar.",
+      "kilde": "https://developers.openai.com/api/docs/bots",
+      "citat": "It is used to crawl content that may be used in training our generative AI foundation models.",
+      "ekstra_citater": [
+        "Disallowing GPTBot indicates a site’s content should not be used in training generative AI foundation models.",
+        "a webmaster can allow OAI-SearchBot in order to appear in search results while disallowing GPTBot to indicate that crawled content should not be used for training OpenAI’s generative AI foundation models."
+      ],
+      "kopi": "kilder/openai-bots.txt",
+      "dato": "ikke angivet på siden",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "OAI-SearchBot",
+      "ejer": "OpenAI",
+      "slags": "søgning",
+      "forklaring": "Blokerer I OAI-SearchBot, viser ChatGPT ikke jeres sider i sine søgesvar, men I kan stadig dukke op som et almindeligt link.",
+      "kilde": "https://developers.openai.com/api/docs/bots",
+      "citat": "OAI-SearchBot is used to surface websites in search results in ChatGPT’s search features.",
+      "ekstra_citater": [
+        "Sites that are opted out of OAI-SearchBot will not be shown in ChatGPT search answers, though can still appear as navigational links."
+      ],
+      "kopi": "kilder/openai-bots.txt",
+      "dato": "ikke angivet på siden",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "ChatGPT-User",
+      "ejer": "OpenAI",
+      "slags": "bruger",
+      "forklaring": "Blokerer I ChatGPT-User, er det ikke sikkert, at det virker, for OpenAI skriver, at reglerne måske ikke gælder, når det er en bruger, der beder ChatGPT hente siden.",
+      "kilde": "https://developers.openai.com/api/docs/bots",
+      "citat": "Because these actions are initiated by a user, robots.txt rules may not apply.",
+      "ekstra_citater": [
+        "When users ask ChatGPT or a CustomGPT a question, it may visit a web page with a ChatGPT-User agent.",
+        "ChatGPT-User is not used for crawling the web in an automatic fashion."
+      ],
+      "kopi": "kilder/openai-bots.txt",
+      "dato": "ikke angivet på siden",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "ClaudeBot",
+      "ejer": "Anthropic",
+      "slags": "træning",
+      "forklaring": "Blokerer I ClaudeBot, holder Anthropic jeres fremtidige indhold ude af de data, de træner deres AI-modeller på.",
+      "kilde": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "citat": "ClaudeBot is our training crawler, and we treat rules that name it directly as more specific than the general signal.",
+      "ekstra_citater": [
+        "When a site restricts `ClaudeBot` access, it signals that the site's future materials should be excluded from our AI model training datasets."
+      ],
+      "kopi": "kilder/anthropic-bots.txt",
+      "dato": "ikke angivet på siden",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "Claude-SearchBot",
+      "ejer": "Anthropic",
+      "slags": "søgning",
+      "forklaring": "Blokerer I Claude-SearchBot, kommer jeres indhold ikke med i Claudes søgeindeks, og I kan blive sværere at finde, når kunder søger via Claude.",
+      "kilde": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "citat": "`Claude-SearchBot` navigates the web to improve search result quality for users.",
+      "ekstra_citater": [
+        "Disabling `Claude-SearchBot` on your site prevents our system from indexing your content for search optimization, which may reduce your site's visibility and accuracy in user search results."
+      ],
+      "kopi": "kilder/anthropic-bots.txt",
+      "dato": "ikke angivet på siden",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "Claude-User",
+      "ejer": "Anthropic",
+      "slags": "bruger",
+      "forklaring": "Blokerer I Claude-User, kan Claude ikke hente jeres sider, når en kunde beder om det, og I kan blive mindre synlige i de svar, kunden får.",
+      "kilde": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "citat": "Disabling `Claude-User` on your site prevents our system from retrieving your content in response to a user query, which may reduce your site's visibility for user-directed web search.",
+      "ekstra_citater": [
+        "When individuals ask questions to Claude, it may access websites using a `Claude-User` agent."
+      ],
+      "kopi": "kilder/anthropic-bots.txt",
+      "dato": "ikke angivet på siden",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "PerplexityBot",
+      "ejer": "Perplexity",
+      "slags": "søgning",
+      "forklaring": "Blokerer I PerplexityBot, risikerer I, at Perplexity ikke viser og linker til jeres sider i sine søgeresultater, og ifølge Perplexity bruges botten ikke til at træne AI-modeller.",
+      "kilde": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "citat": "`PerplexityBot` is designed to surface and link websites in search results on Perplexity.",
+      "ekstra_citater": [
+        "It is not used to crawl content for AI foundation models."
+      ],
+      "kopi": "kilder/perplexity-crawlere.txt",
+      "dato": "ikke angivet på siden",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "Perplexity-User",
+      "ejer": "Perplexity",
+      "slags": "bruger",
+      "forklaring": "Blokerer I Perplexity-User, sker der som regel ingenting, for Perplexity skriver, at den normalt ser bort fra blokeringen, fordi en bruger har bedt om siden.",
+      "kilde": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "citat": "Since a user requested the fetch, this fetcher generally ignores robots.txt rules.",
+      "ekstra_citater": [
+        "When users ask Perplexity a question, it might visit a web page to help provide an accurate answer and include a link to the page in its response."
+      ],
+      "kopi": "kilder/perplexity-crawlere.txt",
+      "dato": "ikke angivet på siden",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "Google-Extended",
+      "ejer": "Google",
+      "slags": "træning",
+      "forklaring": "Blokerer I Google-Extended, må Google ikke træne sine AI-modeller på jeres indhold eller bruge det i AI-svar uden for Google Søgning. Det ændrer ikke jeres plads i Google Søgning eller i Googles AI-oversigter.",
+      "kilde": "https://developers.google.com/crawling/docs/google-extended",
+      "citat": "Google's systems then apply the status to restrict downstream training and non-Search grounding for pages and sites that have disallowed Google-Extended.",
+      "ekstra_citater": [
+        "Google-Extended doesn't impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search.",
+        "To manage whether your content is used for grounding in generative AI features on Google Search (such as AI Overviews and AI Mode), use the [Search generative AI control](https://support.google.com/webmasters/answer/16908024) in Google Search Console.",
+        "Google doesn't run a separate \"Google-Extended web crawler\"."
+      ],
+      "kopi": "kilder/google-extended.txt",
+      "dato": "2026-11-24 (sidst opdateret)",
+      "dato_citat": "Last updated 2026-11-24 UTC.",
+      "note": "Google-Extended er ikke en bot, der besøger jer, men et navn i robots.txt, som Googles almindelige crawlere læser. Googles oversigt over crawlere siger det samme (kilder/google-crawlere.txt).",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "Applebot-Extended",
+      "ejer": "Apple",
+      "slags": "træning",
+      "forklaring": "Blokerer I Applebot-Extended, bruger Apple ikke jeres indhold til at træne sine AI-modeller, men I kan stadig blive fundet via Siri, Spotlight og Safari.",
+      "kilde": "https://support.apple.com/en-us/119829",
+      "citat": "With Applebot-Extended, web publishers can choose to opt out of their website content being used to train Apple’s general purpose foundation models powering generative AI features across Apple products, including Apple Intelligence, Services, and Developer Tools.",
+      "ekstra_citater": [
+        "Applebot-Extended does not crawl webpages.",
+        "Webpages that disallow Applebot-Extended can still be included in search results.",
+        "Your content will remain discoverable through Spotlight, Siri, and Safari, as well as other system-wide features on Apple devices."
+      ],
+      "kopi": "kilder/apple-applebot.txt",
+      "dato": "2026-09-04 (udgivet)",
+      "dato_citat": "Published Date:September 04, 2026",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "CCBot",
+      "ejer": "Common Crawl",
+      "slags": "træning",
+      "forklaring": "Blokerer I CCBot, kommer jeres sider ikke med i Common Crawls åbne arkiv over nettet, som ifølge Vercel ofte bruges til at træne AI-sprogmodeller.",
+      "kilde": "https://commoncrawl.org/ccbot",
+      "citat": "Common Crawl is a non-profit foundation founded with the goal of democratizing access to web information by producing and maintaining an open repository of web crawl data that is universally accessible and analyzable by anyone.",
+      "ekstra_citater": [
+        "To prevent Common Crawl from crawling your website, include the following in your robots.txt:"
+      ],
+      "kopi": "kilder/commoncrawl-ccbot.txt",
+      "dato": "ikke angivet på siden",
+      "note": "Common Crawls egne sider nævner ikke AI-træning, heller ikke FAQ'en (kilder/commoncrawl-faq.txt). At arkivet ofte bruges som træningsdata, står hos Vercel (fakta ccbot-traening), så slags 'træning' er vores vurdering.",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "meta-externalagent",
+      "ejer": "Meta",
+      "slags": "træning",
+      "forklaring": "Blokerer I meta-externalagent, beder I Meta om ikke at hente jeres sider til at træne AI-modeller eller forbedre deres produkter.",
+      "kilde": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+      "citat": "The Meta-ExternalAgent crawler crawls the web for use cases such as training foundation AI models or improving products by indexing content directly.",
+      "kopi": "kilder/meta-crawlere.txt",
+      "dato": "2026-05-21 (opdateret)",
+      "dato_citat": "Updated: May 21, 2026",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "meta-externalfetcher",
+      "ejer": "Meta",
+      "slags": "bruger",
+      "forklaring": "Blokerer I meta-externalfetcher, virker det måske ikke, for Meta skriver, at den kan se bort fra blokeringen, når en bruger har bedt om siden.",
+      "kilde": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+      "citat": "The Meta-ExternalFetcher crawler may bypass robots.txt because it performs fetches that were requested by the user.",
+      "ekstra_citater": [
+        "The Meta-ExternalFetcher crawler fetches individual links at a user’s request"
+      ],
+      "kopi": "kilder/meta-crawlere.txt",
+      "dato": "2026-05-21 (opdateret)",
+      "dato_citat": "Updated: May 21, 2026",
+      "hentet": "2026-11-27"
+    },
+    {
+      "navn": "Bingbot",
+      "ejer": "Microsoft",
+      "slags": "søgning",
+      "forklaring": "Blokerer I Bingbot, kan Microsoft ikke hente jeres sider, og så kan Bing og Copilot heller ikke bruge dem i deres svar.",
+      "kilde": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+      "citat": "This announcement covers web publisher preferences for web content collected through our crawlers and used for training or to inform generated responses, including web-grounded responses in Bing, Copilot, and Microsoft 365.",
+      "ekstra_citater": [
+        "An `Allow` setting does not override a robots.txt rule blocking Bingbot from crawling."
+      ],
+      "kopi": "kilder/bing-praeferencer-2026.txt",
+      "dato": "oktober 2026 (ifølge sidens adresse)",
+      "note": "Microsoft nævner ingen særskilt Copilot-bot i de sider, vi har gemt. Bingbot er Microsofts standardcrawler (fakta copilot-bingbot). Microsofts ældre styring af Bing Chat fra 2023 står i kilder/bing-chat-2023.txt.",
+      "hentet": "2026-11-27"
+    }
+  ],
+  "fakta": [
+    {
+      "id": "cloudflare",
+      "tekst": "Siden juli 2025 blokerer Cloudflare (en tjeneste, som mange hjemmesider ligger bag) som udgangspunkt AI-bots. Når en ny hjemmeside kommer til, spørger Cloudflare ejeren, om AI-bots må komme ind.",
+      "kilde": "https://www.cloudflare.com/press/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large/",
+      "citat": "today announced it is now the first Internet infrastructure provider to block AI crawlers accessing content without permission or compensation, by default.",
+      "ekstra_citater": [
+        "Upon sign-up with Cloudflare, every new domain will now be asked if they want to allow AI crawlers, giving customers the choice upfront to explicitly allow or deny AI crawlers access.",
+        "This significant shift means that every new domain starts with the default of control, and eliminates the need for webpage owners to manually configure their settings to opt out.",
+        "Customers can easily check their settings and enable crawling at any time if they want their content to be freely accessed."
+      ],
+      "kopi": "kilder/cloudflare-pressemeddelelse.txt",
+      "dato": "2025-07-01",
+      "dato_citat": "Press release. July 1, 2025",
+      "note": "Pressemeddelelsen taler om nye domæner og siger ikke klart, om domæner, der lå hos Cloudflare før, også blev blokeret. Ligger kundens side hos Cloudflare, kan en AI-bot altså være lukket ude, selv om robots.txt tillader den.",
+      "hentet": "2026-11-27"
+    },
+    {
+      "id": "javascript",
+      "tekst": "Ifølge en måling fra webfirmaet Vercel kører de store AI-bots, blandt andet GPTBot og ClaudeBot, ikke JavaScript, så de kan ikke læse tekst, der først kommer frem via JavaScript.",
+      "kilde": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+      "citat": "The results consistently show that none of the major AI crawlers currently render JavaScript.",
+      "ekstra_citater": [
+        "This includes: - OpenAI (OAI-SearchBot, ChatGPT-User, GPTBot) - Anthropic (ClaudeBot) - Meta (Meta-ExternalAgent)",
+        "They can't read client-side rendered content.",
+        "Google's Gemini leverages Googlebot's infrastructure, enabling full JavaScript rendering.",
+        "AppleBot renders JavaScript through a browser-based crawler, similar to Googlebot."
+      ],
+      "kopi": "kilder/vercel-ai-crawlere.txt",
+      "dato": "ikke angivet",
+      "note": "Samme artikel siger, at Googles Gemini og AppleBot kører JavaScript. Målingen er Vercels egen, ikke AI-firmaernes, og den kan være forældet.",
+      "hentet": "2026-11-27"
+    },
+    {
+      "id": "llms-txt",
+      "tekst": "llms.txt er et forslag fra 2024 om en kort fil på hjemmesiden, der giver AI-assistenter et overblik med links til de vigtigste sider. Ingen af de AI-firmaer, vi har tjekket, skriver, at deres bots læser filen.",
+      "kilde": "https://llmstxt.org/",
+      "citat": "We propose adding a `/llms.txt` markdown file to websites to provide LLM-friendly content.",
+      "ekstra_citater": [
+        "This file offers brief background information, guidance, and links to detailed markdown files.",
+        "The AI labs themselves publish llms.txt files for their own developer docs:"
+      ],
+      "kopi": "kilder/llmstxt.txt",
+      "dato": "2026-08-10 (anden udgave)",
+      "dato_citat": "September 3, 2024 August 10, 2026",
+      "note": "OpenAI og Perplexity linker selv til en llms.txt øverst i deres dokumentation, og llmstxt.org skriver, at AI-firmaerne udgiver llms.txt til deres egen udviklerdokumentation. Det viser, at de laver filen, ikke at deres bots læser den hos jer. Google nævner ikke llms.txt (fakta google-ai-krav).",
+      "hentet": "2026-11-27"
+    },
+    {
+      "id": "google-ai-krav",
+      "tekst": "Google skriver, at der ikke er ekstra krav eller særlige tilpasninger for at komme med i Googles AI-oversigter og AI Mode.",
+      "kilde": "https://developers.google.com/search/docs/appearance/ai-features",
+      "citat": "There are no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary.",
+      "kopi": "kilder/google-ai-funktioner.txt",
+      "dato": "ikke angivet i den gemte kopi",
+      "note": "Siden nævner ikke llms.txt med navn.",
+      "hentet": "2026-11-27"
+    },
+    {
+      "id": "ccbot-traening",
+      "tekst": "Vercel skriver, at Common Crawls arkiv, som CCBot henter sider til, ofte bruges som træningsdata for store AI-sprogmodeller.",
+      "kilde": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+      "citat": "Common Crawl (CCBot), which is often used as a training dataset for Large Language Models (LLMs) does not render pages.",
+      "kopi": "kilder/vercel-ai-crawlere.txt",
+      "dato": "ikke angivet i den gemte kopi",
+      "hentet": "2026-11-27"
+    },
+    {
+      "id": "ai-traening-signal",
+      "tekst": "Anthropic er fra slutningen af oktober 2026 begyndt at følge et nyt fælles signal, hvor en hjemmeside kan sige nej til AI-træning uden at nævne ClaudeBot ved navn.",
+      "kilde": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "citat": "As of October 30, 2026, Anthropic has begun recognizing a machine-readable signal that lets website owners express a preference about whether their content may be used to train AI models.",
+      "ekstra_citater": [
+        "If your robots.txt file doesn’t mention ClaudeBot"
+      ],
+      "kopi": "kilder/anthropic-bots.txt",
+      "dato": "2026-10-30",
+      "dato_citat": "As of October 30, 2026",
+      "note": "Signalet bygger på et udkast fra IETF, der laver internettets tekniske standarder. Microsofts indlæg fra oktober 2026 (kilder/bing-praeferencer-2026.txt) beskriver lignende præferencer, men dem har vi ikke gennemgået i detaljer, og den præcise skrivemåde i robots.txt har vi ikke gemt.",
+      "hentet": "2026-11-27"
+    },
+    {
+      "id": "copilot-bingbot",
+      "tekst": "Microsoft nævner ingen egen bot for Copilot i de sider, vi har gemt; Bingbot er Microsofts standardcrawler, og Microsoft skriver, at indhold fra deres crawlere også bruges til Copilots svar.",
+      "kilde": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+      "citat": "Bingbot is our standard crawler and handles most of our crawling needs each day.",
+      "kopi": "kilder/bing-crawlere.txt",
+      "dato": "ikke angivet på siden",
+      "note": "Koblingen til Copilot står i kilder/bing-praeferencer-2026.txt (se Bingbot under bots). Andre sider på nettet skriver, at der ikke findes en særskilt Copilot-bot, men det siger Microsoft ikke selv direkte i de sider, vi har gemt.",
+      "hentet": "2026-11-27"
+    }
+  ]
+}
