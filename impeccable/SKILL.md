@@ -20,6 +20,8 @@ Core principles:
 
 **N different drafts to choose from:** when the user asks for several clearly different drafts rather than one direction, follow [references/multi-draft-fanout.md](references/multi-draft-fanout.md) (PRODUCT.md from the chat, roll for variety, shared brief, one subagent per draft, review every render yourself) instead of the single-direction decision page.
 
+**Detector runs, delegated fix passes, and visual-check pitfalls:** see [references/detector-and-delegated-passes.md](references/detector-and-delegated-passes.md). Scan built HTML files explicitly, and never accept "detector 0" without looking at screenshots yourself.
+
 **Launcher unavailable:** On refusal or failure, send a separate message **before the next tool call**: “Context loading did not run; I’ll read the existing project context directly.” Then read existing PRODUCT.md and DESIGN.md without inventing missing context, follow applicable steps 2–3, including reading [reference/craft-floor.md](reference/craft-floor.md) immediately before any UI edit, and continue through permitted tools. This applies to planning and editing; launcher failure alone does not block either.
 
 ## How to design
